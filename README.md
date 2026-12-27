@@ -1,10 +1,12 @@
-#Giảng viên hướng dẫn: ThS. Cao Thị Nhâm
-#Đơn vị chủ quản (Sponsor): Nhóm dự án 
-#Phương pháp & Thời lượng: 
-#Link dùng thử (Mobile App):
-#Account & Password: 
-#Jira Board:
-#Thành viên nhóm
+- **Giảng viên hướng dẫn:** ThS. Cao Thị Nhâm
+- **Đơn vị chủ quản (Sponsor):** 
+- **Nhóm dự án:** 
+- **Phương pháp & Thời lượng:** 
+- **Link dùng thử (Mobile App):** 
+- **Account & Password:** 
+- **Jira Board:** 
+
+## Thành viên nhóm
 
 | STT | Họ và tên | MSSV | Vai trò | Nhiệm vụ | GitHub |
 |:---:|-----------|:----:|---------|----------|:------:|
