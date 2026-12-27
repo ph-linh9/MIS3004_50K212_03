@@ -1,8 +1,9 @@
-Giảng viên hướng dẫn:ThS. Cao Thị Nhâm
-Đơn vị chủ quản (Sponsor):Nhóm dự án 
-Phương pháp & Thời lượng: SCRUM - 13 tuần
-Link dùng thử (Mobile App):
-Jira Board:
+#Giảng viên hướng dẫn: ThS. Cao Thị Nhâm
+#Đơn vị chủ quản (Sponsor): Nhóm dự án 
+#Phương pháp & Thời lượng: 
+#Link dùng thử (Mobile App):
+#Account & Password: 
+#Jira Board:
 #Thành viên nhóm
 
 | STT | Họ và tên | MSSV | Vai trò | Nhiệm vụ | GitHub |
