@@ -1,1 +1,14 @@
-# MIS3004_50K212_03
+Giảng viên hướng dẫn:ThS. Cao Thị Nhâm
+Đơn vị chủ quản (Sponsor):Nhóm dự án 
+Phương pháp & Thời lượng: SCRUM - 13 tuần
+Link dùng thử (Mobile App):
+Jira Board:
+#Thành viên nhóm
+
+| STT | Họ và tên | MSSV | Vai trò | Nhiệm vụ | GitHub |
+|:---:|-----------|:----:|---------|----------|:------:|
+| 1 | Trịnh Thị Phương Linh | 241121521224 | Project Manager | cập nhật sau | https://github.com/ph-linh9 |
+| 2 | Trịnh Thị Phương Linh | 241121521224 | Scrum Master | cập nhật sau |  |
+| 3 | Trịnh Thị Phương Linh | 241121521224 | Member | cập nhật sau |  |
+| 4 | Trịnh Thị Phương Linh | 241121521224 | Member | cập nhật sau |  |
+| 5 | Trịnh Thị Phương Linh | 241121521224 | Member | cập nhật sau |  |
